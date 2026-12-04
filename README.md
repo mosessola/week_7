@@ -24,5 +24,4 @@ Needs Python 3 with pandas and numpy.
 ## data_quality/
 `data_quality_log.csv`, `cleaning_decisions_log.csv`, `missing_values_register.csv`, `maxdiff_set_validation.csv`, `validation_checks.csv`, `original_column_index.csv`.
 
-## Power BI notes
-Relate every fact table to `dim_respondent` on `respondent_key` (many-to-one). Add a `survey_year` slicer. Use `dim_question.comparable_across_years` to decide which visuals may place 2020 beside 2021. Percentages: divide by respondents who **answered**, never by 1,507 / 1,512.
+
